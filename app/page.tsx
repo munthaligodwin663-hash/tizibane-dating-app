@@ -15,7 +15,7 @@ export default function Home() {
         <div style={{width:"100%",maxWidth:420,display:"flex",justifyContent:"space-between"}}><b style={{fontSize:22,color:"#8B4513"}}>TIZIBANE</b><span style={{background:"#FEF3C7",padding:"4px 12px",borderRadius:20,fontSize:13}}>5 matches today</span></div>
         <div style={{width:"100%",maxWidth:420,background:"white",borderRadius:28,overflow:"hidden",marginTop:12,boxShadow:"0 10px 30px rgba(0,0,0,0.15)"}}>
           <img src={m.img} style={{width:"100%",height:380,objectFit:"cover"}} />
-          <div style={{padding:20}}>
+          <div style={{padding:20}}><p style={{textAlign:"center", fontStyle:"italic", padding:"10px 20px"}}>Golden hour in Lusaka. Dressed like the future I'm building, and still waiting for the one who matches the vision.</p>
             <div style={{display:"flex",justifyContent:"space-between"}}><h2 style={{fontSize:22,fontWeight:"bold"}}>{m.name}</h2><span style={{background:"#DCFCE7",padding:"4px 10px",borderRadius:20,fontWeight:"bold",color:"#15803D"}}>{m.score}% Match</span></div>
             <p style={{color:"#666"}}>{m.city}</p>
             <p style={{background:"#FFFBEB",padding:12,borderRadius:12,marginTop:10}}>🎯 {m.intent}<br/>💛 {m.values}</p>
