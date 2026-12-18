@@ -29,7 +29,7 @@ export default function Home() {
           </div>
         </div>
         <button onClick={()=>setView("home")} style={{marginTop:12,color:"#666"}}>← Back home</button>
-      </div>
+      </div></div>
     );
   }
   return (
