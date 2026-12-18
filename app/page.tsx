@@ -44,9 +44,7 @@ export default function Home() {
         <select style={{width:"100%",padding:12,border:"1px solid #ddd",borderRadius:12,marginTop:12}}><option>Your top values</option><option>Faith - Family - Growth</option><option>Loyalty - Ambition - Honesty</option><option>Fun - Adventure - Freedom</option></select>
         <textarea placeholder="In 2 lines: Who are you really?" style={{width:"100%",padding:12,border:"1px solid #ddd",borderRadius:12,marginTop:12}} />
         <button onClick={()=>setView("discover")} style={{width:"100%",padding:16,background:"#8B4513",color:"white",borderRadius:12,fontWeight:"bold",fontSize:18,marginTop:16}}>Find My 5 Matches →</button>
-        <p style={{textAlign:"center",fontSize:12,color:"#999",marginTop:10}}>Verified profiles only - Women choose who messages first</p>
+        <p style={{textAlign:"center",fontSize:12,color:"#999",marginTop:10}}>Verified profiles only - Women choose who messages first</p><p style={{textAlign:"center",fontSize:12,color:"#666"}}>Founded by Godwin Emmanuel Junior Munthali, CEO of Tizibane</p>
       </div>
     </div>
-  );
-}
-<p style={{textAlign:"center",fontSize:12,color:"#666"}}>Founded by Godwin Emmanuel Junior Munthali, CEO of Tizibane</p>
+  )
