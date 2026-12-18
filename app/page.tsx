@@ -44,6 +44,11 @@ export default function Home() {
         <select style={{width:"100%",padding:12,border:"1px solid #ddd",borderRadius:12,marginTop:12}}><option>Your top values</option><option>Faith - Family - Growth</option><option>Loyalty - Ambition - Honesty</option><option>Fun - Adventure - Freedom</option></select>
         <textarea placeholder="In 2 lines: Who are you really?" style={{width:"100%",padding:12,border:"1px solid #ddd",borderRadius:12,marginTop:12}} />
         <button onClick={()=>setView("discover")} style={{width:"100%",padding:16,background:"#8B4513",color:"white",borderRadius:12,fontWeight:"bold",fontSize:18,marginTop:16}}>Find My 5 Matches →</button
-  | Founded by Godwin, CEO of Tizibane
+  <div style={{marginTop:24,padding:16,background:"#FFF5F5",borderRadius:12,textAlign:"center"}}>
+  <h2 style={{fontSize:20,fontWeight:800}}>Meet the Founder</h2>
+  <p style={{marginTop:8}}><b>Godwin Emmanuel Junior Munthali</b></p>
+  <p style={{color:"#666"}}>CEO & Founder of Tizibane</p>
+  <p style={{marginTop:8,fontSize:14}}>Built in Zambia, for Zambia. Tizibane helps you find real love in Lusaka, Chipata, Kitwe and across Zambia.</p>
+</div>
     </div>
  </div>)
