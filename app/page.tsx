@@ -49,3 +49,4 @@ export default function Home() {
     </div>
   );
 }
+<p style={{textAlign:"center",fontSize:12,color:"#666"}}>Founded by Godwin Emmanuel Junior Munthali, CEO of Tizibane</p>
