@@ -51,6 +51,6 @@ export default function Home() {
   <p style={{marginTop:8,fontSize:14}}>Built in Zambia, for Zambia. Tizibane helps you find real love in Lusaka, Chipata, Kitwe and across Zambia.</p>
 </div>
     </div>
- </div>)</div>
+</div>
 );
 }
