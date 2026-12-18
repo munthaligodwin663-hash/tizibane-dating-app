@@ -46,4 +46,4 @@ export default function Home() {
         <button onClick={()=>setView("discover")} style={{width:"100%",padding:16,background:"#8B4513",color:"white",borderRadius:12,fontWeight:"bold",fontSize:18,marginTop:16}}>Find My 5 Matches →</button
   | Founded by Godwin, CEO of Tizibane
     </div>
-  )
+ </div>)
